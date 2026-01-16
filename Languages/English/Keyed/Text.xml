@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <IAS.settings>Settings</IAS.settings>
+  <IAS.resetall.label>Manual config reset</IAS.resetall.label>
+  <IAS.resetall.tooltip>Reset all custom settings</IAS.resetall.tooltip>
+  <IAS.resetall.button>Reset all</IAS.resetall.button>
+  <IAS.reset.button>Reset</IAS.reset.button>
+  <IAS.search>Search</IAS.search>
+  <IAS.resetall.confirm>All custom settings will be removed and replaced with the vanilla settings</IAS.resetall.confirm>
+  <IAS.logging.label>Enable verbose logging</IAS.logging.label>
+  <IAS.logging.tooltip>Shows verbose logging, for finding errors</IAS.logging.tooltip>
+  <IAS.version.label>Installed mod-version: {0}</IAS.version.label>
+  <IAS.error.thing>Error, could not find {0} in the database</IAS.error.thing>
+  <IAS.sameroom>Has to be in the same room</IAS.sameroom>
+  <IAS.sameroom.tooltip>If disabled, the object can be interacted with through walls</IAS.sameroom.tooltip>
+  <IAS.rectwidth>The width of the interaction area: {0}</IAS.rectwidth>
+  <IAS.rectwidth.tooltip>How wide the area where pawns can interact with the building is</IAS.rectwidth.tooltip>
+  <IAS.distancerange>The range of the area</IAS.distancerange>
+  <IAS.distancerange.tooltip>The distance away from the building where the interaction area starts and ends</IAS.distancerange.tooltip>
+</LanguageData>
