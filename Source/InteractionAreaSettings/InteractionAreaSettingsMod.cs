@@ -59,12 +59,12 @@ internal class InteractionAreaSettingsMod : Mod
     /// <summary>
     ///     The settings-window
     /// </summary>
-    /// <param name="rect"></param>
-    public override void DoSettingsWindowContents(Rect rect)
+    /// <param name="inRect"></param>
+    public override void DoSettingsWindowContents(Rect inRect)
     {
-        base.DoSettingsWindowContents(rect);
+        base.DoSettingsWindowContents(inRect);
 
-        var rect2 = rect.ContractedBy(1);
+        var rect2 = inRect.ContractedBy(1);
         leftSideWidth = rect2.ContractedBy(10).width / 5 * 2;
 
         listingStandard = new Listing_Standard();
@@ -226,7 +226,7 @@ internal class InteractionAreaSettingsMod : Mod
                 {
                     if (description.Length > 400)
                     {
-                        description = description[..400] + "...";
+                        description = $"{description[..400]}...";
                     }
 
                     Widgets.Label(new Rect(labelPoint.x, labelPoint.y + 50, 320, 150), description);
@@ -312,7 +312,7 @@ internal class InteractionAreaSettingsMod : Mod
         listingStandard.End();
     }
 
-    private void drawTabsList(Rect rect)
+    private static void drawTabsList(Rect rect)
     {
         var scrollContainer = rect.ContractedBy(10);
         scrollContainer.width = leftSideWidth;

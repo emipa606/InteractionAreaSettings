@@ -10,22 +10,22 @@ internal class InteractionAreaSettingsModSettings : ModSettings
 {
     public Dictionary<string, IntRange> BuildingDistanceRange = new();
 
+    public Dictionary<string, bool> BuildingInSameRoom = new();
+
+    public Dictionary<string, int> BuildingRectWidth = new();
+    public bool VerboseLogging;
+
     private List<string> buildingDistanceRangeKeys;
 
     private List<IntRange> buildingDistanceRangeValues;
-
-    public Dictionary<string, bool> BuildingInSameRoom = new();
 
     private List<string> buildingInSameRoomKeys;
 
     private List<bool> buildingInSameRoomValues;
 
-    public Dictionary<string, int> BuildingRectWidth = new();
-
     private List<string> buildingRectWidthKeys;
 
     private List<int> buildingRectWidthValues;
-    public bool VerboseLogging;
 
     public override void ExposeData()
     {
