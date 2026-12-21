@@ -2,7 +2,7 @@
 <ModSyncNinjaData>
   <ID>060cc20d-692c-46de-923e-6dfeb4ccb039</ID>
   <ModName>Interaction-Area Settings</ModName>
-  <Version>1.7.0</Version>
+  <Version>1.7.1</Version>
   <SaveBreaking>False</SaveBreaking>
   <Host name="Github">
     <Owner>emipa606</Owner>

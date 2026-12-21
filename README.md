@@ -6,11 +6,13 @@ Joy-objects like Televisions and Horseshoe-pins have an area where pawns are whe
 This lets you modify that area, similar to the idea of my [Linkable Settings](https://steamcommunity.com/sharedfiles/filedetails/?id=2739581441)-mod.
 
 In the mod-settings you can modify
-[li]
+
+
 -  Area size
 -  Placement away from the object
 -  If pawns need to be in the same room
-[/li]
+
+
 
 Idea by: FluffyXai
 

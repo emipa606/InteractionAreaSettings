@@ -17,11 +17,11 @@ Joy-objects like Televisions and Horseshoe-pins have an area where pawns are whe
 This lets you modify that area, similar to the idea of my [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2739581441]Linkable Settings[/url]-mod.
 
 In the mod-settings you can modify
-[li]
+[list]
 [*] Area size
 [*] Placement away from the object
 [*] If pawns need to be in the same room
-[/li]
+[/list]
 
 Idea by: FluffyXai
 
@@ -53,5 +53,5 @@ Since modding is just a hobby for me I expect no donations to keep modding. If y
 [/list] 
 
 [url=https://steamcommunity.com/sharedfiles/filedetails/changelog/3647833135][img]https://img.shields.io/github/v/release/emipa606/InteractionAreaSettings?label=latest%20version&amp;style=plastic&amp;labelColor=0070cd&amp;color=white[/img][/url] | interaction, joy</description>
-  <modVersion IgnoreIfNoMatchingField="True">1.7.0</modVersion>
+  <modVersion IgnoreIfNoMatchingField="True">1.7.1</modVersion>
 </ModMetaData>
